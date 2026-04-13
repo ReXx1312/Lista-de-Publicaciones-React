@@ -1,0 +1,74 @@
+/* src/index.css */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  min-height: 100vh;
+  color: #e2e8f0;
+}
+
+/* Tarjetas */
+.card {
+  background: rgba(255, 255, 255, 0.06) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 14px !important;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  background: rgba(255, 255, 255, 0.1) !important;
+}
+
+.card-title {
+  color: #e2e8f0;
+  font-size: 15px;
+}
+
+.card-text {
+  color: rgba(255, 255, 255, 0.45) !important;
+  font-size: 13px;
+}
+
+/* Input de búsqueda */
+.form-control {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  border-radius: 10px !important;
+  color: #fff !important;
+  padding: 10px 16px;
+}
+
+.form-control::placeholder {
+  color: rgba(255, 255, 255, 0.35);
+}
+
+.form-control:focus {
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.3) !important;
+  border-color: rgba(139, 92, 246, 0.6) !important;
+  background: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Badge de número */
+.badge.bg-primary {
+  background: rgba(139, 92, 246, 0.3) !important;
+  color: #c4b5fd !important;
+  border: 1px solid rgba(139, 92, 246, 0.4);
+  font-size: 11px;
+}
+
+/* Títulos */
+h1 {
+  color: #fff;
+}
+
+.lead {
+  color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.text-muted {
+  color: rgba(255, 255, 255, 0.4) !important;
+}
